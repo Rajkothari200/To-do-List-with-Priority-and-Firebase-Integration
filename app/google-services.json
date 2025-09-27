@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979576341960",
+    "project_id": "c030-to-do-list-assignment2",
+    "storage_bucket": "c030-to-do-list-assignment2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979576341960:android:5661b8712144f7e2a1acfd",
+        "android_client_info": {
+          "package_name": "com.example.c030_to_dolist_assignment2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGgZAIHxe-rYabmuLgytzyUdaeO_ETK1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
